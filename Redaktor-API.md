@@ -8,3 +8,7 @@ This plugin also uses a lot more standard Bukkit classes compared to things as
 FAWE, making it easier for the developers and for the users, since they can just use
 whatever has already been given by Bukkit in events (Blocks, Materials, etc.)
 
+
+
+### Current API Documentation
+- [Schematics](https://github.com/Efnilite/Redaktor/wiki/Schematics)
