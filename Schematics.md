@@ -19,6 +19,8 @@ Schematic schematic = RedaktorAPI.load("plugins/Redaktor/schematics/MySchematic.
 schematic.paste(player.getLocation()); // pastes it at player's location
 ```
 
+
+
 ### How to save a Schematic
 You can also very easily save Schematics with the RedaktorAPI:
 
