@@ -1,0 +1,10 @@
+# Redaktor API
+
+Redaktor has a very large API. This is because I want to make everything
+easily accessible, so you don't have to dig in the source code for hours 
+just to find the right code you need for a method.
+
+This plugin also uses a lot more standard Bukkit classes compared to things as
+FAWE, making it easier for the developers and for the users, since they can just use
+whatever has already been given by Bukkit in events (Blocks, Materials, etc.)
+
