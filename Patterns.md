@@ -1,3 +1,3 @@
 # Patterns
 
-<soon>
+_soon_
