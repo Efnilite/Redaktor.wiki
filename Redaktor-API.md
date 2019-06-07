@@ -12,3 +12,6 @@ whatever has already been given by Bukkit in events (Blocks, Materials, etc.)
 
 ### Current API Documentation
 - [Schematics](https://github.com/Efnilite/Redaktor/wiki/Schematics)
+
+
+RedaktorAPI class: https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/RedaktorAPI.java
