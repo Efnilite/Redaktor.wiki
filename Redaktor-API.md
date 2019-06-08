@@ -11,6 +11,8 @@ whatever has already been given by Bukkit in events (Blocks, Materials, etc.)
 
 
 ### Current API Documentation
+- [Editor](https://github.com/Efnilite/Redaktor/wiki/Editor)
+- [Patterns1](https://github.com/Efnilite/Redaktor/wiki/Patterns)
 - [Schematics](https://github.com/Efnilite/Redaktor/wiki/Schematics)
 
 
