@@ -13,6 +13,6 @@ The most complicated pattern is the ChancePattern. This pattern will determine w
 If you have 4 items, and the chances are 25% for all, it does the same as MorePattern: it picks a random one, based on the chance.
 
 If you want your users to, for example, create their own Pattern from a String, you can use the Patterns class to parse a Pattern from a String.
-Patterns class: https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/object/pattern/Patterns.java
+Method for that: https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/RedaktorAPI.java#L53
 
 View the Pattern interface here: https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/object/pattern/Pattern.java
