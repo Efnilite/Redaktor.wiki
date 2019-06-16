@@ -14,6 +14,6 @@ If you notice a class without (proper) documentation, then the class is probably
 - [Editor](https://github.com/Efnilite/Redaktor/wiki/Editor)
 - [Patterns](https://github.com/Efnilite/Redaktor/wiki/Patterns)
 - [Schematics](https://github.com/Efnilite/Redaktor/wiki/Schematics)
-
+- [Getting Async Results](https://github.com/Efnilite/Redaktor/wiki/Getting-Async-Results)
 
 RedaktorAPI class: https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/RedaktorAPI.java
