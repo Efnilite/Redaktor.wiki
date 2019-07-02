@@ -1,5 +1,18 @@
 # Patterns
 
+Patterns are a way of saving how blocks should be placed. This is used in commands and in the API.
+The patterns used by Redaktor are basically the same as the ones used in WorldEdit. There are, however, a few exceptions.
+
+Here are some examples:
+`stone` - This will just set the area to stone.
+`stone,air` This will make a 50-50 divide between stone and air.
+`stone,air,grass_block` If you have more then 1 material in a pattern, it will have a random chance of picking one of the materials you listed.
+`#planks` This will set the area to all available planks.
+`#planks,#slabs` This will set the area to all available planks and all available slabs (the same as `stone,air`)
+
+
+# API
+
 Patterns are a way of saving how blocks should be placed. You have a lot of different patterns, that all result in different outcomes. Right now, there are 3 types of patterns:
 
 ### BlockPattern
