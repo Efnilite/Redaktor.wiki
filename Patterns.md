@@ -17,8 +17,6 @@ View all available types [here](https://github.com/Efnilite/Redaktor/blob/master
 
 `&stone` This will set the area to stone with different types of data. For example, if you use `&stone_stairs`, it will set a random direction and a random waterlogged stat.
 
-`&#planks` You can also combine the 2 modifiers to do what both do.
-
 # API
 
 Patterns are a way of saving how blocks should be placed. You have a lot of different patterns, that all result in different outcomes. Right now, there are 3 types of patterns:
