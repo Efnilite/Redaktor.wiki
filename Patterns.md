@@ -17,6 +17,7 @@ View all available types [here](https://github.com/Efnilite/Redaktor/blob/master
 
 `&stone` This will set the area to stone with different types of data. For example, if you use `&stone_stairs`, it will set a random direction and a random waterlogged stat.
 
+`&#planks` You can also combine the 2 modifiers to do what both do.
 
 # API
 
