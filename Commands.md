@@ -10,9 +10,8 @@ The main command for Redaktor. On execution, it will display all the subcommands
 
 **`/wand`** `permission: redaktor.wand` `usage: /wand`
 
-This command will give you the editing wand.
+This command will give you the editing wand. This also works in survival and adventure mode.
 Example: ![Alt Text](https://media.giphy.com/media/ieChOLDl78GB44Vust/giphy.gif)
-
 
 ## Editor
 
