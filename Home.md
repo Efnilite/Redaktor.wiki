@@ -4,6 +4,8 @@ Redaktor is a small world editing tool. It is optimal for small projects, since 
 
 It's also pretty fast: it can set about 250,000 blocks in 6 seconds.
 
+**Discord:** https://discord.gg/wRpSWHx
+
 **Redaktor API**: https://github.com/Efnilite/Redaktor/wiki/Redaktor-API
 
 **Javadocs**: https://efnilite.github.io/Redaktor/javadoc/
