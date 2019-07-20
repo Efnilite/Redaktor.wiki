@@ -43,7 +43,8 @@ Clears the sender's undo history, making /undo inoperable until the sender perfo
 
 **`/undo`** `permission: redaktor.undo` `usage: /undo [amount]`
 
-Reverses actions that have already been taken. If you do /undo [amount] you can undo as many actions as you want.
+Reverses actions that have already been taken. If you do /undo [amount] you can undo as many actions as you want. Example:
+![Alt Text](https://media.giphy.com/media/SAHB6q69Ji4KwoDR8N/giphy.gif)
 
 **`/redo`** `permission: redaktor.redo` `usage: /redo [amount]`
 
