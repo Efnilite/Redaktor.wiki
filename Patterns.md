@@ -15,7 +15,7 @@ Here are some examples:
 ![Alt Text](https://media.giphy.com/media/fA8iIifCxbjsrINx8j/giphy.gif)
 
 `#planks,#slabs` This will set the area to all available planks and all available slabs (the same as `stone,air`)
-View all available types [here](https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/pattern/BlockTypes.java)
+View all available types [here](https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/pattern/BlockTypes.java#L13)
 
 `&stone` This will set the area to stone with different types of data. For example, if you use `&stone_stairs`, it will set a random direction and a random waterlogged stat.
 
