@@ -10,7 +10,9 @@ Here are some examples:
 
 `stone,air,grass_block` If you have more then 1 material in a pattern, it will have a random chance of picking one of the materials you listed.
 
-`#planks` This will set the area to all available planks.
+`#planks` This will set the area to all available planks. Example:
+
+![Alt Text](https://media.giphy.com/media/fA8iIifCxbjsrINx8j/giphy.gif)
 
 `#planks,#slabs` This will set the area to all available planks and all available slabs (the same as `stone,air`)
 View all available types [here](https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/pattern/BlockTypes.java)
