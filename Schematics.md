@@ -25,15 +25,15 @@ schematic.paste(player.getLocation()); // pastes it at player's location
 You can also very easily save Schematics with the RedaktorAPI:
 
 ```java
-Cuboid cuboid = new Cuboid(Location pos1, Location pos2); // the cube that needs to be saved as schematic
-Schematic schematic = RedaktorAPI.toSchematic(Cuboid cuboid); // wraps the cuboid to a schematic, so that you can save it
+CuboidSelection selection = new CuboidSelection(Location pos1, Location pos2); // the cube that needs to be saved as schematic
+Schematic schematic = RedaktorAPI.toSchematic(CuboidSelection selection); // wraps the cuboid to a schematic, so that you can save it
 schematic.save(String file); // where the cuboid needs to be saved
 ```
 
 Example:
 ```java
-Cuboid cuboid = new Cuboid(player.getLocation(), player2.getLocation()); // creates a new cuboid 
-Schematic schematic = RedaktorAPI.toSchematic(cuboid); // to schematic
+CuboidSelection selection = new CuboidSelection(player.getLocation(), player2.getLocation()); // creates a new cuboid 
+Schematic schematic = RedaktorAPI.toSchematic(selection); // to schematic
 schematic.save("plugins/Redaktor/schematics/PlayerCombo.json"); // saves it
 ```
 
