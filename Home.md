@@ -1,6 +1,6 @@
 Welcome to the Redaktor wiki!
 
-Redaktor is a small world editing tool. It is optimal for small projects, since it has a very user friendly API, and every class that is useful only to the user has been properly documented.
+Redaktor is a small world editing tool. It is optimal for small projects, since it has a very user friendly API, and *every class* has been documented, no matter the importance of it.
 
 It's also pretty fast: it can set about 250,000 blocks in 6 seconds on the default change setting in the config (2000 blocks per tick)
 
