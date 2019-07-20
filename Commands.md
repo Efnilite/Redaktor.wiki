@@ -37,6 +37,18 @@ Sets all the blocks in the current selection to a specific [Pattern](https://git
 
 Copies a selection depending on the x and z (and sometimes y) value. If you do /copy 1 1 1 it will copy your selection once in 3 directions.
 
+**`/clearhistory`** `permission: redaktor.ch` `usage: /ch` `aliases: /ch`
+
+Clears the sender's undo history, making /undo inoperable until the sender performs another change action.
+
+**`/undo`** `permission: redaktor.undo` `usage: /undo [amount]`
+
+Reverses actions that have already been taken. If you do /undo [amount] you can undo as many actions as you want.
+
+**`/redo`** `permission: redaktor.redo` `usage: /redo [amount]`
+
+Reverses undos. Here you can also do /redo [amount] to redo as many actions as you want.
+
 ## Schematic
 
 **`/schematic`** `permission: redaktor.schematic` `usage: /schematic (save|paste) <file> [angle]`
