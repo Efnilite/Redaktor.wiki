@@ -4,17 +4,50 @@ This wiki page will document all the commands that exist in Redaktor, including 
 
 ## Main
 
-**`/redaktor`** `permission: none` `usage: /redaktor`
+**`/redaktor`** `permission: none` `usage: /redaktor [update|version]`
 
 The main command for Redaktor. On execution, it will display all the subcommands.
 
 **`/wand`** `permission: redaktor.wand` `usage: /wand`
 
 This command will give you the editing wand. This also works in survival and adventure mode.
-Example: ![Alt Text](https://media.giphy.com/media/ieChOLDl78GB44Vust/giphy.gif)
+Example: 
+![Alt Text](https://media.giphy.com/media/ieChOLDl78GB44Vust/giphy.gif)
 
 ## Editor
 
+**`/pos1`** `permission: redaktor.pos1` `usage: /pos1 [x,y,z]` `aliases: /position2`
+
+A command for setting position 1 of the selection to the sender's location. You can also set the arguments to a position (/pos1 324,42,43)
+
+**`/pos2`** `permission: redaktor.pos2` `usage: /pos2 [x,y,z]` `aliases: /position1`
+
+A command for setting position 2 of the selection to the sender's location. You can also set the arguments to a position (/pos2 657,32,655)
+
+**`/set`** `permission: redaktor.set` `usage: /set <pattern>`
+
+Sets all the blocks in the current selection to a specific [Pattern](https://github.com/Efnilite/Redaktor/wiki/Patterns).
+
+**`/slow`** `permission: redaktor.slow` `usage: /slow <pattern> <amount of blocks per tick (1/20th of a second)>`
+
+Sets all the blocks in the current selection to a specific [Pattern](https://github.com/Efnilite/Redaktor/wiki/Patterns) at a certain amount of blocks per tick (1/20th of a second). If you were to fill in 1 it would set 20 blocks a second.
+
+**`/copy`** `permission: redaktor.copy` `usage: /copy <x> [y] <z>`
+
+Copies a selection depending on the x and z (and sometimes y) value. If you do /copy 1 1 1 it will copy your selection once in 3 directions.
+
 ## Schematic
 
+**`/schematic`** `permission: redaktor.schematic` `usage: /schematic (save|paste) <file> [angle]`
+
+The command for everything related to schematics. Use /schematic save <file> to save your selection to a schematic file, and use /schematic paste <file> [angle] to paste a schematic file at your location.
+
 ## SuperItem
+
+**`/superitem <command>`** `permission: redaktor.superitem` `usage: /superitem <command>`
+
+The command for making items SuperItems. What SuperItems do is execute a certain command if you click on them. SuperItems can be any material (glass, water bucket, diamond sword, etc.)
+
+**`/removesuperitem`** `permission: redaktor.removesuperitem` `usage: /removesuperitem`
+
+This command will remove any commands attached to the SuperItem the player is currently holding.
