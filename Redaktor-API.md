@@ -14,6 +14,6 @@ Every class in this project has been and will be properly documented. If a class
 - [Editor](https://github.com/Efnilite/Redaktor/wiki/Editor)
 - [Patterns](https://github.com/Efnilite/Redaktor/wiki/Patterns)
 - [Schematics](https://github.com/Efnilite/Redaktor/wiki/Schematics)
-- [Getting Async Results](https://github.com/Efnilite/Redaktor/wiki/Getting-Async-Results)
+- [Commands](https://github.com/Efnilite/Redaktor/wiki/Commands)
 
 RedaktorAPI class: https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/RedaktorAPI.java
