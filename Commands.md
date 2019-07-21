@@ -55,7 +55,9 @@ Reverses undos. Here you can also do /redo [amount] to redo as many actions as y
 
 **`/schematic`** `permission: redaktor.schematic` `usage: /schematic (save|paste) <file> [angle]`
 
-The command for everything related to schematics. Use /schematic save <file> to save your selection to a schematic file, and use /schematic paste <file> [angle] to paste a schematic file at your location.
+The command for everything related to schematics. Use /schematic save <file> to save your selection to a schematic file, and use /schematic paste <file> [angle] to paste a schematic file at your location. Example:
+
+![Alt Text](https://media.giphy.com/media/j5DvSgmFocXLOmMwWV/giphy.gif)
 
 ## SuperItem
 
