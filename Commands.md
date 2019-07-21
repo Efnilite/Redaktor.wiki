@@ -13,7 +13,7 @@ The main command for Redaktor. On execution, it will display all the subcommands
 This command will give you the editing wand. This also works in survival and adventure mode.
 Example: 
 
-![Alt Text](https://media.giphy.com/media/ieChOLDl78GB44Vust/giphy.gif)
+![Alt Text](https://media.giphy.com/media/ZdCKQyhQv4kzE3vsmH/giphy.gif)
 
 ## Editor
 
@@ -27,7 +27,9 @@ A command for setting position 2 of the selection to the sender's location. You 
 
 **`/set`** `permission: redaktor.set` `usage: /set <pattern>`
 
-Sets all the blocks in the current selection to a specific [Pattern](https://github.com/Efnilite/Redaktor/wiki/Patterns).
+Sets all the blocks in the current selection to a specific [Pattern](https://github.com/Efnilite/Redaktor/wiki/Patterns). Example:
+
+![Alt Text](https://media.giphy.com/media/mFpXYRIOiWWVfpHBL7/giphy.gif)
 
 **`/slow`** `permission: redaktor.slow` `usage: /slow <pattern> <amount of blocks per tick (1/20th of a second)>`
 
@@ -45,7 +47,7 @@ Clears the sender's undo history, making /undo inoperable until the sender perfo
 
 Reverses actions that have already been taken. If you do /undo [amount] you can undo as many actions as you want. Example:
 
-![Alt Text](https://media.giphy.com/media/SAHB6q69Ji4KwoDR8N/giphy.gif)
+![Alt Text](https://media.giphy.com/media/XDG2kyrXeOJ9aLhuxS/giphy.gif)
 
 **`/redo`** `permission: redaktor.redo` `usage: /redo [amount]`
 
