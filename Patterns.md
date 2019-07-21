@@ -12,7 +12,7 @@ Here are some examples:
 
 `#planks` This will set the area to all available planks. Example:
 
-![Alt Text](https://media.giphy.com/media/fA8iIifCxbjsrINx8j/giphy.gif)
+![Alt Text](https://media.giphy.com/media/RGS44IddvlhkFL0QN6/giphy.gif)
 
 `#planks,#slabs` This will set the area to all available planks and all available slabs (the same as `stone,air`)
 View all available types [here](https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/pattern/BlockTypes.java#L13)
