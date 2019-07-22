@@ -15,6 +15,6 @@ Every class in this project has been and will be properly documented. If a class
 - [Patterns](https://github.com/Efnilite/Redaktor/wiki/Patterns#api)
 - [Schematics](https://github.com/Efnilite/Redaktor/wiki/Schematics)
 - [Commands](https://github.com/Efnilite/Redaktor/wiki/Commands)
-- [Maven and Gradle] (https://github.com/Efnilite/Redaktor/wiki/Maven-and-Gradle)
+- [Maven and Gradle](https://github.com/Efnilite/Redaktor/wiki/Maven-and-Gradle)
 
 RedaktorAPI class: https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/RedaktorAPI.java
