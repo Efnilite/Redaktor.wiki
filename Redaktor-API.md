@@ -12,7 +12,7 @@ Every class in this project has been and will be properly documented. If a class
 
 ### Current API Documentation
 - [Editor](https://github.com/Efnilite/Redaktor/wiki/Editor)
-- [Patterns](https://github.com/Efnilite/Redaktor/wiki/Patterns)
+- [Patterns](https://github.com/Efnilite/Redaktor/wiki/Patterns#api)
 - [Schematics](https://github.com/Efnilite/Redaktor/wiki/Schematics)
 - [Commands](https://github.com/Efnilite/Redaktor/wiki/Commands)
 
