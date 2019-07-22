@@ -6,16 +6,22 @@ The patterns used by Redaktor are basically the same as the ones used in WorldEd
 Here are some examples:
 `stone` This will just set the area to stone.
 
-`stone,air` This will make a 50-50 divide between stone and air.
+`stone,air` This will make a 50-50 divide between stone and air. Example:
 
-`stone,air,grass_block` If you have more then 1 material in a pattern, it will have a random chance of picking one of the materials you listed.
+![Alt Text](https://media.giphy.com/media/XF3qvFqf1mRyTmUDe0/giphy.gif)
+
+`stone,air,grass_block` If you have more then 1 material in a pattern, it will have a random chance of picking one of the materials you listed. Example:
+
+![Alt Text](https://media.giphy.com/media/U6RtXvKaSIbpAPg88H/giphy.gif)
 
 `#planks` This will set the area to all available planks. Example:
 
 ![Alt Text](https://media.giphy.com/media/RGS44IddvlhkFL0QN6/giphy.gif)
 
 `#planks,#slabs` This will set the area to all available planks and all available slabs (the same as `stone,air`)
-View all available types [here](https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/pattern/BlockTypes.java#L13)
+View all available types [here](https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/pattern/BlockTypes.java#L13). Example:
+
+![Alt Text](https://media.giphy.com/media/XxRLUBBzZFjaHX22bR/giphy.gif)
 
 `&stone` This will set the area to stone with different types of data. For example, if you use `&stone_stairs`, it will set a random direction and a random waterlogged stat.
 
