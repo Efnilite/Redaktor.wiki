@@ -1,7 +1,7 @@
 If you want to use Redaktor in a project, you can import it using Maven or Gradle.
 
 ## Gradle
-If you're using Gradle, it will be pretty easy to import.
+![](https://i.imgur.com/Sr6Cp4P.png)
 
 **Steps**
 
@@ -19,7 +19,11 @@ dependencies {
 }
 ```
 
+
 ## Maven
+![](https://i.imgur.com/bEsKrA3.png)
+
+**Steps**
 
 #1 - Download the latest jar file (or which version you want) from [here](https://github.com/Efnilite/Redaktor/releases) 
 
