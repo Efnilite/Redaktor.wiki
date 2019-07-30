@@ -1,4 +1,4 @@
-# Redaktor API
+![](https://i.imgur.com/t7RUMWK.png)
 
 Redaktor has a very large API. This is because I want to make everything
 easily accessible, so you don't have to dig in the source code for hours 
@@ -16,5 +16,4 @@ Every class in this project has been and will be properly documented. If a class
 - [Schematics](https://github.com/Efnilite/Redaktor/wiki/Schematics)
 - [Commands](https://github.com/Efnilite/Redaktor/wiki/Commands)
 - [Maven and Gradle](https://github.com/Efnilite/Redaktor/wiki/Maven-and-Gradle)
-
-RedaktorAPI class: https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/RedaktorAPI.java
+- [RedaktorAPI class](https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/RedaktorAPI.java)
