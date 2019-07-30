@@ -1,4 +1,4 @@
-# Patterns
+![](https://i.imgur.com/8HnnBvk.png)
 
 Patterns are a way of saving how blocks should be placed. This is used in commands and in the API.
 The patterns used by Redaktor are basically the same as the ones used in WorldEdit. There are, however, a few exceptions.
