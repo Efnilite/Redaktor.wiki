@@ -1,4 +1,4 @@
-# Commands
+![](https://i.imgur.com/oezZuAI.png)
 
 This wiki page will document all the commands that exist in Redaktor, including the permission, usage, etc.
 
