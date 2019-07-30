@@ -1,3 +1,5 @@
+![](https://i.imgur.com/g2ZVQoC.png)
+
 Welcome to the Redaktor wiki!
 
 Redaktor is a small world editing tool. It is optimal for small projects, since it has a very user friendly API, and *every class* has been documented, no matter the importance of it.
