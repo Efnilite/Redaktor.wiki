@@ -10,6 +10,6 @@ It's also pretty fast: it can set about 250,000 blocks in 6 seconds on the defau
 
 **Discord:** https://discord.gg/wRpSWHx
 
-**Redaktor API**: https://github.com/Efnilite/Redaktor/wiki/Redaktor-API
+**Redaktor API**: https://github.com/Efnilite/Redaktor/wiki/API
 
 **Javadocs**: https://efnilite.github.io/Redaktor/javadoc/
