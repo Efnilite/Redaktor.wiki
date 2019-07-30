@@ -39,4 +39,4 @@ schematic.save("plugins/Redaktor/schematics/PlayerCombo.json"); // saves it
 
 
 
-View the full (and mostly documented) source code [here](https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/object/schematic/Schematic.java)
+View the full (and mostly documented) source code [here](https://github.com/Efnilite/Redaktor/blob/master/src/main/java/com/efnilite/redaktor/schematic/Schematic.java)
