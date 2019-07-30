@@ -1,4 +1,4 @@
-# Editor
+![](https://i.imgur.com/HMUd5ga.png)
 
 The Editor class is one of the most important classes in Redaktor. This is the shortcut centre for editing blocks.
 
