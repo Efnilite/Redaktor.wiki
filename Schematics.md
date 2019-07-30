@@ -1,4 +1,4 @@
-# Schematics
+![](https://i.imgur.com/ppIsScg.png)
 
 Schematics in Redaktor are very different from other world editing tools.
 Redaktor uses JSON files to read and store blocks and dimensions, instead of a custom file format, such as .schematic.
