@@ -35,10 +35,6 @@ Sets all the blocks in the current selection to a specific [Pattern](https://git
 
 Sets all the blocks in the current selection to a specific [Pattern](https://github.com/Efnilite/Redaktor/wiki/Patterns) at a certain amount of blocks per tick (1/20th of a second). If you were to fill in 1 it would set 20 blocks a second.
 
-**`/copy`** `permission: redaktor.copy` `usage: /copy <x> [y] <z>`
-
-Copies a selection depending on the x and z (and sometimes y) value. If you do /copy 1 1 1 it will copy your selection once in 3 directions.
-
 **`/clearhistory`** `permission: redaktor.ch` `usage: /ch` `aliases: /ch`
 
 Clears the sender's undo history, making /undo inoperable until the sender performs another change action.
@@ -52,6 +48,24 @@ Reverses actions that have already been taken. If you do /undo [amount] you can 
 **`/redo`** `permission: redaktor.redo` `usage: /redo [amount]`
 
 Reverses undos. Here you can also do /redo [amount] to redo as many actions as you want.
+
+## Cuboid commands
+
+**`/chunk`** `permission: redaktor.chunk` `usage: /chunk`
+
+Selects the chunk the player is currently in.
+
+**`/walls`** `permission: redaktor.walls` `usage: /walls`
+
+Selects the walls of the current selection. This doesn't include the roof or floor of the selection.
+
+**`/edges`** `permission: redaktor.edges` `usage: /edges`
+
+Selects the edges of the current selection.
+
+**`/duplicate`** `permission: redaktor.duplicate` `usage: /duplicate <x> [y] <z>`
+
+Copies a selection depending on the x and z (and sometimes y) value. If you do /copy 1 1 1 it will copy your selection once in 3 directions.
 
 ## Schematic
 
